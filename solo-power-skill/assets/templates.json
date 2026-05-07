@@ -1,0 +1,48 @@
+{
+  "name": "SOLO Power Skill Templates",
+  "version": "1.0.0",
+  "templates": {
+    "readme": {
+      "sections": ["特性", "快速开始", "文档", "贡献", "许可证"],
+      "badges": ["License", "TypeScript", "MCP"]
+    },
+    "api": {
+      "sections": ["基础信息", "接口列表", "错误码", "最佳实践"],
+      "auth_methods": ["Bearer Token", "API Key", "OAuth 2.0"]
+    },
+    "tech-spec": {
+      "sections": ["背景与目标", "技术选型", "架构设计", "实施计划", "风险评估"],
+      "diagrams": ["系统架构图", "数据流图", "时序图"]
+    },
+    "report": {
+      "sections": ["执行摘要", "项目进展", "关键指标", "风险与问题", "下一步计划"],
+      "metrics": ["完成率", "质量评分", "用户满意度"]
+    },
+    "manual": {
+      "sections": ["简介", "安装指南", "快速入门", "功能详解", "常见问题"],
+      "formats": ["Markdown", "HTML", "PDF"]
+    }
+  },
+  "code_templates": {
+    "typescript": {
+      "class": "export class ${ClassName} {\n  // ...\n}",
+      "interface": "interface ${InterfaceName} {\n  // ...\n}",
+      "function": "export async function ${functionName}(): Promise<void> {\n  // ...\n}"
+    },
+    "python": {
+      "class": "class ${ClassName}:\n    def __init__(self):\n        pass",
+      "function": "def ${function_name}():\n    pass"
+    }
+  },
+  "workflow_templates": {
+    "file-batch": {
+      "operations": ["rename", "transform", "validate", "backup"]
+    },
+    "code-refactor": {
+      "operations": ["transform-callbacks", "add-types", "update-imports"]
+    },
+    "data-process": {
+      "operations": ["validate-schema", "clean-data", "transform", "export"]
+    }
+  }
+}
